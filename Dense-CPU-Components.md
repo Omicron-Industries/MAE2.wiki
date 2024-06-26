@@ -1,0 +1,3 @@
+Adds in Dense CPU Co-Processing Units that provide more than 1 thread. Not much to say really. Not a lot of people seem to know this, but you can sneak-use any crafting unit in your hand to disassemble them into their storage component and casing. This is stock behavior, but some people don't know this and it means you can easily mix and match coprocessors and storages to min-max a cpu.
+
+Just to note this somewhere, MAE2 also removes the arbitrary cap AE2 puts on threads a Co-Processing Unit can add. Not important for the user, but important to mod devs doing the same thing.
